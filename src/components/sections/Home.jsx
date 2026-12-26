@@ -53,8 +53,8 @@ const Home = ({ load }) => {
           <div className="text-center md:text-left">
             <Name load={load} />
             <p className="text-base sm:text-lg md:text-xl text-gray-400 max-w-lg mb-6 sm:mb-8 md:mx-0 mx-auto px-2 sm:px-0">
-              Frontend web wizard, AI/ML enthusiast, and Graphics Designer
-              explorer, turning ideas into beautiful digital realities. Let's build
+              Software Engineer, AI/ML enthusiast, and Graphics Designer,
+              turning ideas into scalable digital realities. Let's build
               something awesome!
             </p>
             <div className="flex flex-col sm:flex-row md:justify-start justify-center items-center gap-3 sm:gap-4 px-2 sm:px-0">

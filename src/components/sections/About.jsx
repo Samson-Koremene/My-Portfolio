@@ -17,7 +17,17 @@ const About = () => {
     "Astro.js",
     "Typescript",
   ];
-  const backend = ["Supabase", "Firebase"];
+  const backend = [
+    "Python",
+    "Node.js",
+    "SQL",
+    "NoSQL",
+    "PostgreSQL",
+    "AWS",
+    "Supabase",
+    "REST APIs",
+    "Firebase",
+  ];
 
   return (
     <section
@@ -34,10 +44,10 @@ const About = () => {
           </h2>
           <div className="max-w-3xl mx-auto p-4 sm:p-6 border-white/10 border rounded-xl hover:-translate-y-1 transition-all duration-300 text-center backdrop-blur-sm bg-white/[0.02] hover:bg-white/[0.04] hover:border-blue-500/30 hover:shadow-[0_8px_30px_rgba(59,130,246,0.15)]">
             <p className="mb-4 sm:mb-6 text-sm sm:text-base text-gray-300 leading-relaxed">
-              I am a passionate Frontend Web Developer and specialist with a
-              keen eye for design and a drive for innovation. My expertise lies
-              in building seamless, responsive user interfaces and crafting
-              engaging digital experiences across platforms.
+              I am a passionate Software Engineer with a keen eye for design and
+              a drive for innovation. My expertise lies in building scalable web
+              applications, integrating APIs and AI-powered systems, and
+              delivering seamless digital experiences across platforms.
             </p>
             <a
               href="/Samson_Koremene_Resume.pdf"
@@ -122,20 +132,28 @@ const About = () => {
               <div className="space-y-3 sm:space-y-4 text-gray-300">
                 <div>
                   <h4 className="font-semibold text-sm sm:text-base">
-                    Front-end AI Engineer
+                    Frontend Web Developer
                   </h4>
                   <p className="text-xs sm:text-sm text-gray-400">
-                    FlyRank AI · Internship
+                    <a
+                      href="https://flyrank.ai/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-blue-400 hover:text-blue-300 transition-colors"
+                    >
+                      FlyRank (flyrank.ai)
+                    </a>
                   </p>
                   <p className="text-xs sm:text-sm text-gray-500">
-                    Jun 2026 - Present · 4 mos
+                    Jun 2026 - Present
                   </p>
                   <p className="text-xs sm:text-sm">
                     Lagos State, Nigeria · Remote
                   </p>
                   <p className="text-xs sm:text-sm mt-2">
-                    Currently interning at FlyRank AI as an AI intern, focusing
-                    on Front-end AI Engineering.
+                    Working as a Frontend Web Developer at FlyRank, building
+                    user-facing interfaces and integrating AI-driven workflows
+                    with React and TypeScript.
                   </p>
                 </div>
                 <div>

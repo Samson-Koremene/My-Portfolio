@@ -5,6 +5,37 @@ import RevealOnScroll from "../RevealOnScroll";
 const Project = () => {
   const featuredProjects = [
     {
+      title: "SupportIQ",
+      description:
+        "Frontend Lead Developer and backend contributor for SupportIQ, an AI-native customer support platform and shared inbox featuring knowledge-base-grounded chat assistants, automated ticket triage, and agent reply drafting.",
+      technologies: [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Python",
+        "Node.js",
+        "PostgreSQL",
+      ],
+      liveUrl: "https://usesupportiq.com/",
+      githubUrl: "#",
+    },
+    {
+      title: "Grocera (Vendor & Admin Portal)",
+      description:
+        "Lead Web Frontend Developer for the vendor and admin portals of Grocera, a multi-vendor grocery marketplace connecting customers with local merchants and delivery riders across catalog, order, and operations workflows.",
+      technologies: ["Web Frontend", "Vendor Portal", "Admin Portal"],
+      liveUrl: "https://mygrocera.com/",
+      githubUrl: "#",
+    },
+    {
+      title: "FlyRank",
+      description:
+        "Worked as a Frontend Web Developer at FlyRank, an AI-powered SEO, AEO, and organic growth platform, building user-facing web interfaces and integrating AI-driven workflows using React and TypeScript.",
+      technologies: ["React", "TypeScript", "AI Workflows"],
+      liveUrl: "https://flyrank.ai/",
+      githubUrl: "#",
+    },
+    {
       title: "The House Studios",
       description:
         "Contributed to the development of The House Studios, a premier production studio platform in Lagos offering bookable spaces for creators, brands, and storytellers.",
